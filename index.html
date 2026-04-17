@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHCloud - TinyWebDB Dosya Paylaşımı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GHCloud</h1>
+            <p>TinyWebDB ile Güvenli Dosya Paylaşımı</p>
+        </header>
+
+        <main>
+            <section id="upload-section" class="card">
+                <h2>Dosya Yükle</h2>
+                <div class="input-group">
+                    <input type="file" id="fileInput">
+                    <button id="uploadBtn">Yükle</button>
+                </div>
+                <div id="uploadStatus" class="status"></div>
+                <div id="resultCode" class="result-code" style="display: none;">
+                    <p>Dosya Kodunuz:</p>
+                    <strong id="generatedCode"></strong>
+                    <button onclick="copyCode()">Kopyala</button>
+                </div>
+            </section>
+
+            <section id="download-section" class="card">
+                <h2>Dosya İndir</h2>
+                <div class="input-group">
+                    <input type="text" id="downloadCode" placeholder="Dosya kodunu girin">
+                    <button id="downloadBtn">İndir</button>
+                </div>
+                <div id="downloadStatus" class="status"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 GHCloud - Manus tarafından geliştirildi</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
